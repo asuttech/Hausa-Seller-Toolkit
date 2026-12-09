@@ -76,5 +76,5 @@ See `examples/zobo-katsina.md` for a full package.
 npx skills add asuttech/hausa-seller-Toolkit --skill hausa-voiceover-script
 npx skills add asuttech/hausa-seller-Toolkit --skill nigerian-ad-claims-checker
 npx skills add asuttech/hausa-seller-Toolkit --skill hausa-whatsapp-status-writer
-npx skills add asuttechE/hausa-seller-Toolkit --skill sallah-ramadan-campaign
+npx skills add asuttech/hausa-seller-Toolkit --skill sallah-ramadan-campaign
 ```
