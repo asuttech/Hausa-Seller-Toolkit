@@ -1,0 +1,11 @@
+{
+  "name": "hausa-seller-Toolkit",
+  "displayName": "Hausa Seller Toolkit",
+  "version": "1.0.0",
+  "description": "Hausa video adverts, captions, voiceovers, seasonal campaigns and Nigerian ad-claims checks for small sellers in Northern Nigeria.",
+  "author": { "name": "YOURNAME" },
+  "homepage": "https://github.com/asuttech/Hausa-Seller-Toolkit",
+  "repository": "https://github.com/asuttech/Hausa-Seller-Toolkit.git",
+  "license": "MIT",
+  "keywords": ["hausa", "nigeria", "marketing", "video", "tiktok", "whatsapp", "katsina", "kano", "african-languages", "advertising"]
+}

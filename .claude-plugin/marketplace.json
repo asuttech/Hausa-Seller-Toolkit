@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "hausa-seller-Toolkit",
+  "version": "1.0.0",
+  "description": "Skills for Hausa-speaking small sellers: video adverts, captions, voiceovers, campaigns and ad-claims checks.",
+  "owner": { "name": "ASUTTECH" },
+  "plugins": [
+    {
+      "name": "hausa-seller-Toolkit",
+      "source": "./",
+      "description": "Hausa video adverts, captions, voiceovers, seasonal campaigns and NAFDAC/ARCON claims checks.",
+      "version": "1.0.0",
+      "author": { "name": "ASUTTECH" },
+      "keywords": ["hausa", "nigeria", "marketing", "video"]
+    }
+  ]
+}

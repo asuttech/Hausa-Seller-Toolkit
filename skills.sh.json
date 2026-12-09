@@ -1,0 +1,21 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Video & Voice",
+      "description": "Hausa video adverts, AI video prompts and voiceovers for small sellers.",
+      "skills": ["hausa-brand-video-maker", "hausa-voiceover-script"]
+    },
+    {
+      "title": "Posts & Campaigns",
+      "description": "Short Hausa captions and seasonal selling plans.",
+      "skills": ["hausa-whatsapp-status-writer", "sallah-ramadan-campaign"]
+    },
+    {
+      "title": "Compliance",
+      "description": "Check adverts against Nigerian NAFDAC and ARCON rules.",
+      "skills": ["nigerian-ad-claims-checker"]
+    }
+  ]
+}
