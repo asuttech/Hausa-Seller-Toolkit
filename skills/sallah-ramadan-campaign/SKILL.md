@@ -54,6 +54,6 @@ A table of posts: **Day | Format (status / TikTok / photo) | Hook idea | Goal**.
 ## Related skills
 
 ```bash
-npx skills add YOURNAME/hausa-seller-Toolkit --skill hausa-brand-video-maker
-npx skills add YOURNAME/hausa-seller-Toolkit --skill hausa-whatsapp-status-writer
+npx skills add asuttech/hausa-seller-Toolkit --skill hausa-brand-video-maker
+npx skills add asuttech/hausa-seller-Toolkit --skill hausa-whatsapp-status-writer
 ```

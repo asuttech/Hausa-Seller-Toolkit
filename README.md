@@ -12,18 +12,18 @@ Agent skills that help small sellers in Northern Nigeria (Katsina, Kano, Kaduna,
 
 ## Install
 
-Replace `YOURNAME` with the GitHub account that hosts this repo.
+Replace `asuttech` with the GitHub account that hosts this repo.
 
 **Any agent (skills CLI):**
 ```bash
-npx skills add YOURNAME/hausa-seller-Toolkit
+npx skills add asuttech/hausa-seller-Toolkit
 # one skill only:
-npx skills add YOURNAME/hausa-seller-Toolkit --skill hausa-brand-video-maker
+npx skills add asuttech/hausa-seller-Toolkit --skill hausa-brand-video-maker
 ```
 
 **Claude Code plugin:**
 ```
-/plugin marketplace add YOURNAME/hausa-seller-Toolkit
+/plugin marketplace add asuttech/hausa-seller-Toolkit
 /plugin install hausa-seller-Toolkit@hausa-seller-Toolkit
 ```
 

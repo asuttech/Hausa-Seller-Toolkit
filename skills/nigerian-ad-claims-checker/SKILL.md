@@ -33,5 +33,5 @@ Read `references/rules-summary.md` for the rules this skill is based on.
 ## Related skills
 
 ```bash
-npx skills add YOURNAME/hausa-seller-Toolkit --skill hausa-brand-video-maker
+npx skills add asuttech/hausa-seller-Toolkit --skill hausa-brand-video-maker
 ```
