@@ -24,7 +24,7 @@ npx skills add asuttech/hausa-seller-Toolkit --skill hausa-brand-video-maker
 **Claude Code plugin:**
 ```
 /plugin marketplace add asuttech/hausa-seller-Toolkit
-/plugin install hausa-seller-Toolkit@hausa-seller-Toolkit
+/plugin install hausa-seller-toolkit@hausa-seller-toolkit
 ```
 
 **claude.ai upload:** run `./build_skill_packages.sh`, then upload each file from `dist/` under Customize > Skills. (Menu names change; check Claude's help centre.)
