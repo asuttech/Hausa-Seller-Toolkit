@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 - 2026-12
+- New `references/lipsync-path.md`: talking-presenter path. Make Hausa audio first, then use a lipsync/avatar model that takes audio (OmniHuman, Fabric, PixVerse Lipsync), instead of asking a video model to speak Hausa. Includes a test-first rule and consent and labelling rules.
+- `hausa-brand-video-maker` points to it, and says to turn off built-in audio generation for Hausa videos.
+- 4 new test prompts.
+
 ## 1.3.0 - 2026-12
 - `hausa-voiceover-script`: ElevenLabs section rewritten from the official Eleven v4 and Best practices docs.
   - Corrected: Eleven v4 has no Style or Speed slider and no SSML, so `<break>` tags are not used.

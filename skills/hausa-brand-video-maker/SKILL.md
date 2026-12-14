@@ -3,7 +3,7 @@ name: hausa-brand-video-maker
 description: "Create a Hausa video-advert package for small sellers in Northern Nigeria (Katsina, Kano, Kaduna, Sokoto): Hausa script, English meaning, voiceover text, shot list, AI video prompts for Veo, Sora and Kling, and a caption. Can also rebuild the structure of a video the seller likes. Use when a seller wants a video advert, TikTok video or WhatsApp status video for zobo, perfume, turaren wuta, abaya, food, skincare, thrift or phone accessories, or asks for a Hausa advert script. Triggers: Hausa advert, Hausa video, bidiyo, talla, WhatsApp status video, TikTok video for my product, video like this one, AI video prompt for Veo, Sora or Kling."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.4.0"
   last_updated: "2026-12"
 ---
 
@@ -64,7 +64,7 @@ Emotion tags for the director: `[murmushi]` smile, `[jin dadi]` enjoying, `[kira
 2. **English meaning**, line by line
 3. **Voiceover text**: clean Hausa, no tags, numbers written in words (see the `hausa-voiceover-script` skill)
 4. **Shot list**: 4-5 shots matching the time table, each shot saying what it **proves** (not just what it shows)
-5. **AI video prompts** for Veo, Sora and Kling: read `references/video-prompts.md`
+5. **AI video prompts** for Veo, Sora and Kling: read `references/video-prompts.md`. If the seller wants a **talking presenter**, read `references/lipsync-path.md` (Hausa audio first, then a lipsync model)
 6. **Caption + text overlays**: speech captions, plus separate price / offer / call-to-action overlays
 7. **Posting notes**: size, ratio, length from `references/platform-specs.md`
 
@@ -74,7 +74,7 @@ Run the "Review before posting" checklist in `references/viral-craft.md` on your
 
 ## Important: video models do not speak Hausa reliably
 
-Generate the video **without dialogue**, then add the Hausa voice separately: record your own voice (best for trust) or use text-to-speech. The `khaya-tts` skill (Khaya AI, language code `hau`) can produce Hausa audio. See `hausa-voiceover-script`.
+Generate the video **without dialogue** (turn off any built-in audio generation), then add the Hausa voice separately: record your own voice (best for trust) or use text-to-speech. For a talking face, give the Hausa audio to a lipsync model (`references/lipsync-path.md`). The `khaya-tts` skill (Khaya AI, language code `hau`) can produce Hausa audio. See `hausa-voiceover-script`.
 
 ## Example
 

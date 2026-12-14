@@ -19,6 +19,10 @@ Replace `asuttech` with the GitHub account that hosts this repo.
 npx skills add asuttech/hausa-seller-Toolkit
 # one skill only:
 npx skills add asuttech/hausa-seller-Toolkit --skill hausa-brand-video-maker
+
+npx skills add asuttech/Hausa-Seller-Toolkit@hausa-brand-video-maker
+
+npx skills add https://github.com/asuttech/Hausa-Seller-Toolkit --skill hausa-brand-video-maker
 ```
 
 **Claude Code plugin:**
